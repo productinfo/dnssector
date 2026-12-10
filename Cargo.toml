@@ -1,6 +1,6 @@
 [package]
 name = "dnssector"
-version = "0.2.15"
+version = "0.2.16"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "DNS packet parser and builder with wire-format validation, query and response manipulation, and DNS record editing."
 keywords = ["dns", "parser", "packet", "protocol", "network"]
