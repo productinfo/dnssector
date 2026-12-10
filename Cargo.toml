@@ -7,6 +7,7 @@ keywords = ["dns", "parser", "packet", "protocol", "network"]
 license = "ISC"
 edition = "2021"
 repository = "https://github.com/jedisct1/dnssector"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 anyhow = "1"
